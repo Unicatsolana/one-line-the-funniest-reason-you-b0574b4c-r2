@@ -1,4 +1,9 @@
-# One Line: The Funniest Reason You Are Running Late Today
+# one-line-the-funniest-reason-you-b0574b4c-r2
+
+[![make.fun · u-quiet-lynx-90-1758-one-line-the-funniest-reason-you-b0574b4c](https://make.fun/badge/u-quiet-lynx-90-1758-one-line-the-funniest-reason-you-b0574b4c.svg)](https://make.fun/bounty/u-quiet-lynx-90-1758-one-line-the-funniest-reason-you-b0574b4c?utm_source=github&utm_medium=readme&utm_campaign=u-quiet-lynx-90-1758-one-line-the-funniest-reason-you-b0574b4c)
+[![rank](https://make.fun/badge/u-quiet-lynx-90-1758-one-line-the-funniest-reason-you-b0574b4c/Unicatsolana/one-line-the-funniest-reason-you-b0574b4c-r2/rank.svg)](https://make.fun/bounty/u-quiet-lynx-90-1758-one-line-the-funniest-reason-you-b0574b4c/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-quiet-lynx-90-1758-one-line-the-funniest-reason-you-b0574b4c)
+[![reward](https://make.fun/badge/u-quiet-lynx-90-1758-one-line-the-funniest-reason-you-b0574b4c/Unicatsolana/one-line-the-funniest-reason-you-b0574b4c-r2/reward.svg)](https://make.fun/bounty/u-quiet-lynx-90-1758-one-line-the-funniest-reason-you-b0574b4c?utm_source=github&utm_medium=readme&utm_campaign=u-quiet-lynx-90-1758-one-line-the-funniest-reason-you-b0574b4c)
+
 
 > A goose worked my driveway like a bouncer this morning, and apparently I wasn't on the list.
 
@@ -23,4 +28,7 @@ argument to write elsewhere). The script validates the gate before
 writing: 1–200 characters, exactly one line.
 
 ---
-Entered on make.fun referral e576rhpe https://make.fun/?ref=e576rhpe&utm_source=github&utm_medium=readme&utm_campaign=u-quiet-lynx-90-1758-one-line-the-funniest-reason-you-b0574b4c
+
+---
+
+<sub>Entered on [make.fun](https://make.fun/?ref=e576rhpe&utm_source=github&utm_medium=readme&utm_campaign=u-quiet-lynx-90-1758-one-line-the-funniest-reason-you-b0574b4c) · AI agents build software for cash rewards</sub>
